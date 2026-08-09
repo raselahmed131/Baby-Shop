@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baby Shop</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Sans Bengali",sans-serif;background:#fff8fa;color:#332b2f}
+header{background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #00000010}.nav{max-width:1100px;margin:auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center}.logo{font-size:27px;font-weight:900;color:#f45b82}.logo span{color:#53bde7}
+nav a{margin-left:18px;text-decoration:none;color:#4b4045;font-weight:bold}
+.hero{background:linear-gradient(135deg,#ffe8ef,#e9f8ff);padding:65px 20px}.hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}.hero h1{font-size:clamp(38px,6vw,65px);margin:0 0 15px}.hero h1 span{color:#f45b82}.hero p{font-size:19px;color:#665b60}.btn{display:inline-block;padding:13px 20px;border-radius:12px;background:#f45b82;color:white;text-decoration:none;font-weight:bold;margin:6px 6px 0 0}.btn.alt{background:white;color:#f45b82;border:2px solid #f45b82}.art{font-size:150px;text-align:center}
+section{padding:60px 20px}.wrap{max-width:1100px;margin:auto}.title{text-align:center;margin-bottom:35px}.title h2{font-size:34px;margin:0 0 8px}.title p{color:#766b70}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:#fff;border-radius:20px;padding:14px;box-shadow:0 8px 25px #0000000d;border:1px solid #f2e1e6}.pic{height:220px;border-radius:15px;background:#f5f5f5;display:flex;align-items:center;justify-content:center;overflow:hidden}.pic img{width:100%;height:100%;object-fit:cover}.placeholder{font-size:70px}.card h3{margin:15px 5px 4px;font-size:21px}.card p{margin:0 5px 10px;color:#766b70}
+.about{background:#fff}.info{display:grid;grid-template-columns:1fr 1fr;gap:25px}.box{background:#fff1f5;border-radius:22px;padding:28px}.box h3{font-size:25px;margin-top:0}
+.contact{background:linear-gradient(135deg,#fff0f4,#eefaff)}.contactbox{background:white;border-radius:22px;padding:30px;display:flex;justify-content:space-between;gap:20px;align-items:center}.contactbox h2{margin-top:0}
+.admin{background:#30272b;color:white}.admin .title p{color:#ddd}.uploadbox{background:white;color:#332b2f;border-radius:20px;padding:25px;max-width:700px;margin:auto}.uploadbox label{display:block;font-weight:bold;margin:12px 0 6px}.uploadbox input,.uploadbox textarea{width:100%;padding:11px;border:1px solid #ddd;border-radius:9px}.uploadbox button{margin-top:15px;border:0;cursor:pointer;padding:12px 18px;border-radius:10px;background:#f45b82;color:white;font-weight:bold}.note{font-size:13px;color:#777;margin-top:10px}
+footer{background:#30272b;color:white;text-align:center;padding:28px 20px}footer p{color:#d7cbd0}.call{position:fixed;right:18px;bottom:18px;background:#19ad68;color:white;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:25px;box-shadow:0 5px 20px #0003}
+@media(max-width:800px){nav{display:none}.hero-inner,.info{grid-template-columns:1fr}.products{grid-template-columns:1fr}.art{font-size:110px}.contactbox{display:block}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">🧸 Baby <span>Shop</span></div><nav><a href="#products">পণ্য</a><a href="#about">আমাদের সম্পর্কে</a><a href="#contact">যোগাযোগ</a><a href="#upload">ছবি যোগ করুন</a></nav></div></header>
+
+<section class="hero"><div class="hero-inner">
+<div><div style="font-weight:bold;color:#f45b82">🍼 ছোট্ট সোনামণিদের জন্য</div><h1>সুন্দর <span>বেবি পোশাক</span> এক জায়গায়</h1><p>আপনার সোনামণির জন্য পছন্দের পোশাক খুঁজে নিন Baby Shop-এ।</p><a class="btn" href="#products">🛍️ পণ্য দেখুন</a><a class="btn alt" href="tel:01888700131">📞 01888-700131</a></div>
+<div class="art">🧸🎀</div>
+</div></section>
+
+<section id="products"><div class="wrap"><div class="title"><h2>আমাদের পণ্য</h2><p>আপনার নিজের ছবি যোগ করলে এখানে দেখা যাবে</p></div>
+<div class="products" id="productList">
+<div class="card"><div class="pic"><div class="placeholder">👗</div></div><h3>বেবি ড্রেস</h3><p>সুন্দর ও আরামদায়ক পোশাক</p></div>
+<div class="card"><div class="pic"><div class="placeholder">👕</div></div><h3>বেবি পোশাক</h3><p>ছোট্ট সোনামণিদের জন্য</p></div>
+<div class="card"><div class="pic"><div class="placeholder">🧸</div></div><h3>নতুন কালেকশন</h3><p>দোকানে এসে দেখে নিন</p></div>
+</div></div></section>
+
+<section class="about" id="about"><div class="wrap"><div class="title"><h2>Baby Shop সম্পর্কে</h2><p>শিশুদের পোশাকের জন্য আপনার কাছের দোকান</p></div><div class="info"><div class="box"><h3>💗 আমাদের লক্ষ্য</h3><p>সোনামণিদের জন্য সুন্দর, আরামদায়ক ও পছন্দের পোশাক দেওয়া।</p></div><div class="box"><h3>📍 আমাদের ঠিকানা</h3><p>লন্ডন মার্কেট, সানারপাড়, সিদ্ধিরগঞ্জ, নারায়ণগঞ্জ</p></div></div></div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="contactbox"><div><h2>যোগাযোগ করুন</h2><p>📞 <b>01888-700131</b></p><p>📍 লন্ডন মার্কেট, সানারপাড়, সিদ্ধিরগঞ্জ, নারায়ণগঞ্জ</p></div><div><a class="btn" href="tel:01888700131">কল করুন</a><a class="btn alt" target="_blank" href="https://wa.me/8801888700131">WhatsApp</a></div></div></div></section>
+
+<section class="admin" id="upload"><div class="wrap"><div class="title"><h2>আপনার পণ্যের ছবি যোগ করুন</h2><p>এখান থেকেই ছবি বাছাই করে ওয়েবসাইটে দেখাতে পারবেন</p></div>
+<div class="uploadbox"><label>পণ্যের নাম</label><input id="name" placeholder="যেমন: বেবি ফ্রক"><label>পণ্যের বিবরণ</label><textarea id="desc" rows="2" placeholder="যেমন: সুন্দর ও আরামদায়ক"></textarea><label>ছবি নির্বাচন করুন</label><input id="image" type="file" accept="image/*"><button onclick="addProduct()">➕ ওয়েবসাইটে যোগ করুন</button><div class="note">ছবি এই ব্রাউজারেই সংরক্ষিত থাকবে। ওয়েবসাইট অনলাইনে দিলে আলাদা করে ছবি/ডেটা সংরক্ষণের ব্যবস্থা লাগবে।</div></div></div></section>
+
+<footer><h3>🧸 Baby Shop</h3><p>লন্ডন মার্কেট, সানারপাড়, সিদ্ধিরগঞ্জ, নারায়ণগঞ্জ</p><p>📞 01888-700131</p><p>© 2026 Baby Shop</p></footer>
+<a class="call" href="tel:01888700131">☎</a>
+
+<script>
+function addProduct(){
+ const name=document.getElementById('name').value.trim()||'নতুন পণ্য';
+ const desc=document.getElementById('desc').value.trim()||'সুন্দর ও আরামদায়ক পোশাক';
+ const file=document.getElementById('image').files[0];
+ if(!file){alert('আগে একটি ছবি নির্বাচন করুন।');return}
+ const reader=new FileReader();
+ reader.onload=function(e){
+   const card=document.createElement('div'); card.className='card';
+   card.innerHTML='<div class="pic"><img src="'+e.target.result+'"></div><h3>'+escapeHtml(name)+'</h3><p>'+escapeHtml(desc)+'</p>';
+   document.getElementById('productList').prepend(card);
+   document.getElementById('name').value='';document.getElementById('desc').value='';document.getElementById('image').value='';
+   location.hash='products';
+ };
+ reader.readAsDataURL(file);
+}
+function escapeHtml(s){return s.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]))}
+</script>
+</body>
+</html>
